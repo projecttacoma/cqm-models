@@ -1,5 +1,5 @@
-const mongoose = require('mongoose/browser');
 const cql = require('cql-execution');
+const mongoose = require('../mongoose');
 const DateTime = require('./DateTime');
 
 function Interval(key, options) {

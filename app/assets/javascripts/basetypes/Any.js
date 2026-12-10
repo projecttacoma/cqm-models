@@ -1,5 +1,5 @@
-const mongoose = require('mongoose/browser');
 const cql = require('cql-execution');
+const mongoose = require('../mongoose');
 const QDMDate = require('./QDMDate');
 
 function Any(key, options) {

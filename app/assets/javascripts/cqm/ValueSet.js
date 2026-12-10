@@ -1,4 +1,4 @@
-const mongoose = require('mongoose/browser');
+const mongoose = require('../mongoose');
 const Concept = require('./Concept.js');
 
 const [String] = [mongoose.Schema.Types.String];

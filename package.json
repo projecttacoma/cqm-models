@@ -1,11 +1,12 @@
 {
   "name": "cqm-models",
-  "version": "4.3.2",
+  "version": "4.3.3",
   "description": "This library contains auto generated Mongo (Mongoose.js) models that correspond to the QDM (Quality Data Model) specification.",
   "license": "ISC",
   "main": "app/assets/javascripts/index.js",
   "browser": {
-    "index.js": "dist/index.js"
+    "index.js": "dist/index.js",
+    "./app/assets/javascripts/mongoose.js": "./app/assets/javascripts/mongoose.browser.js"
   },
   "repository": {
     "type": "git",
@@ -23,6 +24,7 @@
     "mongoose": "^9.11.4"
   },
   "devDependencies": {
+    "@mongoosejs/browser": "^0.1.3",
     "browserify": "^17.0.0",
     "eslint": "^8.53.0",
     "eslint-config-airbnb-base": "^15.0.0",
@@ -41,13 +43,13 @@
     "test": "npx jest",
     "coverage": "npx jest --coverage",
     "lint": "eslint 'app/assets/javascripts/**/*.js'",
-    "dist": "yarn && browserify app/assets/javascripts/index.js > dist/index.js",
-    "browser": "browserify app/assets/javascripts/browser.js > dist/browser.js",
-    "browser_test": "browserify app/assets/javascripts/browser.js > tmp/dist/browser.js",
-    "dist_test": "browserify app/assets/javascripts/index.js > tmp/dist/index.js",
+    "dist": "yarn && cp node_modules/@mongoosejs/browser/dist/mongoose.umd.js.LICENSE.txt dist/mongoose.umd.js.LICENSE.txt && cat node_modules/@mongoosejs/browser/dist/mongoose.umd.js > dist/index.js && browserify app/assets/javascripts/index.js >> dist/index.js",
+    "browser": "cp node_modules/@mongoosejs/browser/dist/mongoose.umd.js.LICENSE.txt dist/mongoose.umd.js.LICENSE.txt && cat node_modules/@mongoosejs/browser/dist/mongoose.umd.js > dist/browser.js && browserify app/assets/javascripts/browser.js >> dist/browser.js",
+    "browser_test": "cat node_modules/@mongoosejs/browser/dist/mongoose.umd.js > tmp/dist/browser.js && browserify app/assets/javascripts/browser.js >> tmp/dist/browser.js",
+    "dist_test": "cat node_modules/@mongoosejs/browser/dist/mongoose.umd.js > tmp/dist/index.js && browserify app/assets/javascripts/index.js >> tmp/dist/index.js",
     "build-cql": "cd ./node_modules/cql-execution && yarn install && cd ../../"
   },
-   "overrides": {
+  "overrides": {
     "elliptic": "^6.6.1",
     "js-yaml": "^4.2.0"
   }

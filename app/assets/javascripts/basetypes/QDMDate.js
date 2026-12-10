@@ -1,5 +1,5 @@
-const mongoose = require('mongoose/browser');
 const cql = require('cql-execution');
+const mongoose = require('../mongoose');
 
 // cql.Date constructor name overlaps with Mongoose Date, so a custom class (CqlDate) is added
 class CqlDate extends cql.Date {}

@@ -1,4 +1,4 @@
-const mongoose = require('mongoose/browser');
+const mongoose = require('../mongoose');
 
 // using mBuffer to not conflict with system Buffer
 const [mBuffer, ObjectId] = [

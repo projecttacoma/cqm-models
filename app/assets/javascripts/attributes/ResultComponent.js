@@ -1,4 +1,4 @@
-const mongoose = require('mongoose/browser');
+const mongoose = require('../mongoose');
 
 const { ComponentSchemaFunction } = require('./Component');
 const Code = require('../basetypes/Code');

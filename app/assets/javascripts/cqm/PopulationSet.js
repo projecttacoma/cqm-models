@@ -1,5 +1,5 @@
 /* eslint-disable no-unused-vars, no-param-reassign */
-const mongoose = require('mongoose/browser');
+const mongoose = require('../mongoose');
 const { StatementReferenceSchema } = require('./CQLStatementDependency');
 
 const [Mixed] = [

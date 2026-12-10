@@ -1,5 +1,5 @@
 const cql = require('cql-execution');
-const Mongoose = require('mongoose/browser');
+const Mongoose = require('mongoose');
 
 // Data Element Schemas
 const AdverseEvent = require('./../../../app/assets/javascripts/AdverseEvent.js').AdverseEvent;

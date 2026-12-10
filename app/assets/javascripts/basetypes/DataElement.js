@@ -1,5 +1,5 @@
-const mongoose = require('mongoose/browser');
 const cql = require('cql-execution');
+const mongoose = require('../mongoose');
 const Code = require('./Code.js');
 const Identifier = require('../attributes/Identifier');
 

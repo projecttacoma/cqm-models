@@ -1,5 +1,5 @@
-const mongoose = require('mongoose/browser');
 const cql = require('cql-execution');
+const mongoose = require('../mongoose');
 
 function Quantity(key, options) {
   mongoose.SchemaType.call(this, key, options, 'Quantity');

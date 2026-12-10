@@ -1,4 +1,4 @@
-const mongoose = require('mongoose/browser');
+const mongoose = require('../mongoose');
 
 const StatementReferenceSchema = new mongoose.Schema({
   library_name: String,
