@@ -12,9 +12,9 @@ jobs:
 
     strategy:
       matrix:
-        ruby-version: [3.0]
+        ruby-version: ['3.0']
         mongodb-version: [4.2, 4.4]
-        node-version: [18.x]
+        node-version: [20.x]
 
     steps:
     - uses: actions/checkout@v3

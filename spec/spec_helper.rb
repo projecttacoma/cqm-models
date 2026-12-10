@@ -2,7 +2,6 @@ require_relative './simplecov_init'
 require 'bundler/setup'
 require 'cqm/models'
 require 'nokogiri'
-require 'byebug'
 
 Mongoid.load!('config/mongoid.yml', :test)
 
