@@ -52,6 +52,8 @@ yarn run dist
 yarn run browser
 ``` 
 
+Once dependencies are installed, `npm run dist` and `npm run browser` also work without Yarn.
+
 ## Running the tests
 
 ### To run frontend Jasmine tests

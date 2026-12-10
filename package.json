@@ -43,7 +43,7 @@
     "test": "npx jest",
     "coverage": "npx jest --coverage",
     "lint": "eslint 'app/assets/javascripts/**/*.js'",
-    "dist": "yarn && cp node_modules/@mongoosejs/browser/dist/mongoose.umd.js.LICENSE.txt dist/mongoose.umd.js.LICENSE.txt && cat node_modules/@mongoosejs/browser/dist/mongoose.umd.js > dist/index.js && browserify app/assets/javascripts/index.js >> dist/index.js",
+    "dist": "cp node_modules/@mongoosejs/browser/dist/mongoose.umd.js.LICENSE.txt dist/mongoose.umd.js.LICENSE.txt && cat node_modules/@mongoosejs/browser/dist/mongoose.umd.js > dist/index.js && browserify app/assets/javascripts/index.js >> dist/index.js",
     "browser": "cp node_modules/@mongoosejs/browser/dist/mongoose.umd.js.LICENSE.txt dist/mongoose.umd.js.LICENSE.txt && cat node_modules/@mongoosejs/browser/dist/mongoose.umd.js > dist/browser.js && browserify app/assets/javascripts/browser.js >> dist/browser.js",
     "browser_test": "cat node_modules/@mongoosejs/browser/dist/mongoose.umd.js > tmp/dist/browser.js && browserify app/assets/javascripts/browser.js >> tmp/dist/browser.js",
     "dist_test": "cat node_modules/@mongoosejs/browser/dist/mongoose.umd.js > tmp/dist/index.js && browserify app/assets/javascripts/index.js >> tmp/dist/index.js",
