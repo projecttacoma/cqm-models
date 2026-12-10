@@ -20,7 +20,7 @@
   ],
   "dependencies": {
     "cql-execution": "3.3.2",
-    "mongoose": "^7.8.4"
+    "mongoose": "^9.11.4"
   },
   "devDependencies": {
     "browserify": "^17.0.0",
