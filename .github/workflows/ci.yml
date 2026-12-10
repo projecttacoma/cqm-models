@@ -12,8 +12,8 @@ jobs:
 
     strategy:
       matrix:
-        ruby-version: ['3.0']
-        mongodb-version: [4.2, 4.4]
+        ruby-version: ['3.4']
+        mongodb-version: ['4.4', '6.0']
         node-version: [20.x]
 
     steps:
@@ -22,7 +22,6 @@ jobs:
       uses: ruby/setup-ruby@v1
       with:
         ruby-version: ${{ matrix.ruby-version }}
-        bundler: 2.3.17
     - name: Install dependencies
       run: bundle install
     - name: Start MongoDB

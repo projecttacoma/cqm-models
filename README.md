@@ -56,6 +56,8 @@ Once dependencies are installed, `npm run dist` and `npm run browser` also work 
 
 ## Running the tests
 
+The Ruby tests require Ruby 3.4 and MongoDB 4.4 or newer. Install Ruby dependencies with `bundle install` before running them.
+
 ### To run frontend Jasmine tests
 
 ```
