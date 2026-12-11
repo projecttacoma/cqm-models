@@ -1,6 +1,6 @@
 const CQM = require('./../../../app/assets/javascripts/cqm/AllCQMModels')
 const AdverseEvent = require('./../../../app/assets/javascripts/AdverseEvent.js').AdverseEvent;
-const Buffer = require('mongoose/browser').Schema.Types.Buffer;
+const Buffer = require('mongoose').Schema.Types.Buffer;
 
 describe('CQM', () => {
 

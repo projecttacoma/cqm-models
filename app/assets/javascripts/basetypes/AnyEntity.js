@@ -1,4 +1,4 @@
-const mongoose = require('mongoose/browser');
+const mongoose = require('../mongoose');
 const { PatientEntity } = require('../attributes/PatientEntity');
 const { Practitioner } = require('../attributes/Practitioner');
 const { CarePartner } = require('../attributes/CarePartner');

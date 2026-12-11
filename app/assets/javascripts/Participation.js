@@ -1,4 +1,4 @@
-const mongoose = require('mongoose/browser');
+const mongoose = require('./mongoose');
 
 const { IdentifierSchema } = require('./attributes/Identifier');
 const { DataElementSchema } = require('./basetypes/DataElement');

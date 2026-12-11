@@ -3,4 +3,4 @@ test:
     default:
       database: cqm_models_test
       hosts:
-        - localhost:27017
+        - "localhost:<%= ENV.fetch('CQM_MODELS_MONGODB_PORT', '27017') %>"

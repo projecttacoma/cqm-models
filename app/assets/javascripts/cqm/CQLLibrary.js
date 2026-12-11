@@ -1,4 +1,4 @@
-const mongoose = require('mongoose/browser');
+const mongoose = require('../mongoose');
 const { StatementDependencySchema } = require('./CQLStatementDependency');
 
 const [Mixed, mDate] = [
