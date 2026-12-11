@@ -61,6 +61,15 @@ Once dependencies are installed, `npm run dist` and `npm run browser` also work 
 
 The Ruby tests require Ruby 3.4 and MongoDB 4.4 or newer. Install Ruby dependencies with `bundle install` before running them.
 
+The Ruby tests drop all collections in the `cqm_models_test` database and clear `tmp/` and `app/models/test/`.
+To use an isolated MongoDB server instead of the default `localhost:27017`, for example:
+
+```bash
+docker run --rm -d --name cqm-models-test-mongo -p 127.0.0.1:27018:27017 mongo:6.0
+CQM_MODELS_MONGODB_PORT=27018 bundle exec rake
+docker stop cqm-models-test-mongo
+```
+
 ### To run frontend Jasmine tests
 
 ```
