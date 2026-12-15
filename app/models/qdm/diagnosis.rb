@@ -5,6 +5,8 @@ module QDM
     embedded_in :patient
     field :authorDatetime, type: DateTime
     field :prevalencePeriod, type: QDM::Interval
+    field :effectiveTime, type: QDM::Interval
+    field :status, type: String
     field :anatomicalLocationSite, type: QDM::Code
     field :severity, type: QDM::Code
     embeds_many :recorder, class_name: 'QDM::Entity'

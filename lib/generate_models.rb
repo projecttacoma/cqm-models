@@ -127,6 +127,11 @@ modelinfo.xpath('//ns4:typeInfo').each do |type|
     attributes << { name: attribute_name, type: attribute_type }
   end
 
+  if datatype_name == 'Diagnosis'
+    attributes << { name: 'effectiveTime', type: 'interval<System.DateTime>' }
+    attributes << { name: 'status', type: 'System.String' }
+  end
+
   # Add the label as qdmTitle
   qdm_title = type['label']
   if qdm_title.nil? # If there's no label, check if there is a "positive" profile

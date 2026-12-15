@@ -423,6 +423,15 @@ describe('getByQrdaOid', () => {
   });
 });
 
+describe('Diagnosis QRDA fields', () => {
+  it('preserves nullable effectiveTime and status values', () => {
+    const diagnosis = new Diagnosis({ effectiveTime: null, status: 'active' }).toObject();
+
+    expect(diagnosis).toHaveProperty('effectiveTime', null);
+    expect(diagnosis).toHaveProperty('status', 'active');
+  });
+});
+
 describe('findRecords', () => {
   beforeEach( () => {
     qdmPatient = new QDMPatient({

@@ -22,6 +22,8 @@ const [Number, String] = [
 const DiagnosisSchema = DataElementSchema({
   authorDatetime: DateTime,
   prevalencePeriod: Interval,
+  effectiveTime: Interval,
+  status: String,
   anatomicalLocationSite: Code,
   severity: Code,
   recorder: [AnyEntity],
